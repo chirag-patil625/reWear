@@ -1,0 +1,51 @@
+{
+  "about": {
+    "title": "About ReWear",
+    "subtitle": "Sustainable Fashion for a Better Tomorrow",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "ReWear was founded with a simple mission: to make sustainable fashion accessible to everyone while reducing textile waste. We believe that every piece of clothing has a story, and we're here to help continue that story."
+      },
+      {
+        "type": "paragraph",
+        "text": "Our carefully curated collection features high-quality pre-loved clothing and accessories from top brands. Each item is thoroughly inspected and graded for condition, ensuring you get exactly what you expect."
+      },
+      {
+        "type": "heading",
+        "text": "Our Values"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Sustainability: Reducing fashion waste one piece at a time",
+          "Quality: Only the best pre-loved items make it to our store",
+          "Affordability: Luxury fashion at accessible prices",
+          "Community: Building a community of conscious consumers"
+        ]
+      }
+    ],
+    "image": "https://images.pexels.com/photos/1536619/pexels-photo-1536619.jpeg"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "We'd love to hear from you",
+    "email": "hello@rewear.com",
+    "phone": "(555) 123-4567",
+    "address": {
+      "street": "123 Sustainable Street",
+      "city": "Green City",
+      "state": "GC",
+      "zip": "12345"
+    },
+    "hours": {
+      "weekdays": "Monday - Friday: 9:00 AM - 6:00 PM",
+      "weekend": "Saturday - Sunday: 10:00 AM - 4:00 PM"
+    },
+    "social": {
+      "instagram": "@rewear_official",
+      "facebook": "ReWear Thrift",
+      "twitter": "@rewear_store"
+    }
+  }
+}

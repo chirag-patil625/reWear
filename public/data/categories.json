@@ -1,0 +1,41 @@
+[
+  {
+    "id": "women",
+    "name": "Women",
+    "slug": "women",
+    "image": "https://images.pexels.com/photos/1536619/pexels-photo-1536619.jpeg",
+    "description": "Discover unique women's fashion pieces",
+    "subcategories": [
+      { "id": "dresses", "name": "Dresses", "slug": "dresses" },
+      { "id": "outerwear", "name": "Outerwear", "slug": "outerwear" },
+      { "id": "knitwear", "name": "Knitwear", "slug": "knitwear" },
+      { "id": "tops", "name": "Tops", "slug": "tops" }
+    ]
+  },
+  {
+    "id": "men",
+    "name": "Men",
+    "slug": "men",
+    "image": "https://images.pexels.com/photos/1183266/pexels-photo-1183266.jpeg",
+    "description": "Quality men's clothing and accessories",
+    "subcategories": [
+      { "id": "outerwear", "name": "Outerwear", "slug": "outerwear" },
+      { "id": "tops", "name": "Tops", "slug": "tops" },
+      { "id": "blazers", "name": "Blazers", "slug": "blazers" },
+      { "id": "pants", "name": "Pants", "slug": "pants" }
+    ]
+  },
+  {
+    "id": "accessories",
+    "name": "Accessories",
+    "slug": "accessories",
+    "image": "https://images.pexels.com/photos/1152077/pexels-photo-1152077.jpeg",
+    "description": "Complete your look with unique accessories",
+    "subcategories": [
+      { "id": "bags", "name": "Bags", "slug": "bags" },
+      { "id": "shoes", "name": "Shoes", "slug": "shoes" },
+      { "id": "scarves", "name": "Scarves", "slug": "scarves" },
+      { "id": "jewelry", "name": "Jewelry", "slug": "jewelry" }
+    ]
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Women's Fashion",
+      "slug": "women",
+      "description": "Discover unique vintage and pre-loved women's clothing, from elegant dresses to casual everyday wear.",
+      "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=800",
+      "subcategories": [
+        { "name": "Dresses", "slug": "dresses" },
+        { "name": "Tops", "slug": "tops" },
+        { "name": "Jackets", "slug": "jackets" },
+        { "name": "Pants", "slug": "pants" },
+        { "name": "Shoes", "slug": "shoes" }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Men's Fashion",
+      "slug": "men",
+      "description": "Find quality pre-owned men's clothing, from classic suits to casual weekend wear.",
+      "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800",
+      "subcategories": [
+        { "name": "Shirts", "slug": "shirts" },
+        { "name": "Jackets", "slug": "jackets" },
+        { "name": "Sweaters", "slug": "sweaters" },
+        { "name": "Pants", "slug": "pants" },
+        { "name": "Shoes", "slug": "shoes" }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Accessories",
+      "slug": "accessories",
+      "description": "Complete your look with our curated selection of vintage and designer accessories.",
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=800",
+      "subcategories": [
+        { "name": "Bags", "slug": "bags" },
+        { "name": "Jewelry", "slug": "jewelry" },
+        { "name": "Scarves", "slug": "scarves" },
+        { "name": "Belts", "slug": "belts" },
+        { "name": "Sunglasses", "slug": "sunglasses" }
+      ]
+    }
+  ]
+}

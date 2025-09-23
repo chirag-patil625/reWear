@@ -1,0 +1,191 @@
+[
+  {
+    "id": "1",
+    "name": "Vintage Leather Jacket",
+    "price": 89.99,
+    "originalPrice": 299.99,
+    "image": "https://images.pexels.com/photos/1124460/pexels-photo-1124460.jpeg",
+    "images": [
+      "https://images.pexels.com/photos/1124460/pexels-photo-1124460.jpeg",
+      "https://images.pexels.com/photos/1040945/pexels-photo-1040945.jpeg"
+    ],
+    "category": "women",
+    "subcategory": "outerwear",
+    "sizes": ["S", "M"],
+    "condition": "Excellent",
+    "brand": "Zara",
+    "description": "Classic brown leather jacket in excellent condition. Perfect for adding edge to any outfit. Features asymmetrical zip closure and multiple pockets.",
+    "inStock": true,
+    "featured": true,
+    "tags": ["vintage", "leather", "jacket", "outerwear"]
+  },
+  {
+    "id": "2",
+    "name": "Silk Floral Dress",
+    "price": 45.99,
+    "originalPrice": 159.99,
+    "image": "https://images.pexels.com/photos/1926769/pexels-photo-1926769.jpeg",
+    "images": [
+      "https://images.pexels.com/photos/1926769/pexels-photo-1926769.jpeg"
+    ],
+    "category": "women",
+    "subcategory": "dresses",
+    "sizes": ["M", "L"],
+    "condition": "Very Good",
+    "brand": "H&M",
+    "description": "Beautiful silk dress with floral print. Midi length, perfect for spring and summer occasions.",
+    "inStock": true,
+    "featured": true,
+    "tags": ["silk", "floral", "dress", "midi"]
+  },
+  {
+    "id": "3",
+    "name": "Classic Denim Jacket",
+    "price": 32.99,
+    "originalPrice": 89.99,
+    "image": "https://images.pexels.com/photos/1040945/pexels-photo-1040945.jpeg",
+    "images": [
+      "https://images.pexels.com/photos/1040945/pexels-photo-1040945.jpeg"
+    ],
+    "category": "men",
+    "subcategory": "outerwear",
+    "sizes": ["M", "L", "XL"],
+    "condition": "Good",
+    "brand": "Levi's",
+    "description": "Classic blue denim jacket. Timeless piece that goes with everything. Shows minimal wear.",
+    "inStock": true,
+    "featured": false,
+    "tags": ["denim", "jacket", "classic", "casual"]
+  },
+  {
+    "id": "4",
+    "name": "Wool Sweater",
+    "price": 28.99,
+    "originalPrice": 79.99,
+    "image": "https://images.pexels.com/photos/1346187/pexels-photo-1346187.jpeg",
+    "images": [
+      "https://images.pexels.com/photos/1346187/pexels-photo-1346187.jpeg"
+    ],
+    "category": "women",
+    "subcategory": "knitwear",
+    "sizes": ["S", "M"],
+    "condition": "Very Good",
+    "brand": "Uniqlo",
+    "description": "Soft wool sweater in cream color. Cozy and warm for colder days.",
+    "inStock": true,
+    "featured": false,
+    "tags": ["wool", "sweater", "cream", "cozy"]
+  },
+  {
+    "id": "5",
+    "name": "Vintage Band T-Shirt",
+    "price": 24.99,
+    "image": "https://images.pexels.com/photos/1656684/pexels-photo-1656684.jpeg",
+    "images": [
+      "https://images.pexels.com/photos/1656684/pexels-photo-1656684.jpeg"
+    ],
+    "category": "men",
+    "subcategory": "tops",
+    "sizes": ["L", "XL"],
+    "condition": "Good",
+    "description": "Authentic vintage band t-shirt. Great for music lovers and casual wear.",
+    "inStock": true,
+    "featured": false,
+    "tags": ["vintage", "band", "tshirt", "music"]
+  },
+  {
+    "id": "6",
+    "name": "Designer Handbag",
+    "price": 125.99,
+    "originalPrice": 399.99,
+    "image": "https://images.pexels.com/photos/1152077/pexels-photo-1152077.jpeg",
+    "images": [
+      "https://images.pexels.com/photos/1152077/pexels-photo-1152077.jpeg"
+    ],
+    "category": "accessories",
+    "subcategory": "bags",
+    "sizes": ["One Size"],
+    "condition": "Excellent",
+    "brand": "Michael Kors",
+    "description": "Genuine leather designer handbag in excellent condition. Classic style that never goes out of fashion.",
+    "inStock": true,
+    "featured": true,
+    "tags": ["designer", "handbag", "leather", "luxury"]
+  },
+  {
+    "id": "7",
+    "name": "Running Sneakers",
+    "price": 55.99,
+    "originalPrice": 129.99,
+    "image": "https://images.pexels.com/photos/1464625/pexels-photo-1464625.jpeg",
+    "images": [
+      "https://images.pexels.com/photos/1464625/pexels-photo-1464625.jpeg"
+    ],
+    "category": "accessories",
+    "subcategory": "shoes",
+    "sizes": ["8", "9", "10"],
+    "condition": "Very Good",
+    "brand": "Nike",
+    "description": "Comfortable running sneakers in great condition. Perfect for workouts and casual wear.",
+    "inStock": true,
+    "featured": false,
+    "tags": ["sneakers", "running", "nike", "athletic"]
+  },
+  {
+    "id": "8",
+    "name": "Maxi Dress",
+    "price": 38.99,
+    "originalPrice": 119.99,
+    "image": "https://images.pexels.com/photos/1536619/pexels-photo-1536619.jpeg",
+    "images": [
+      "https://images.pexels.com/photos/1536619/pexels-photo-1536619.jpeg"
+    ],
+    "category": "women",
+    "subcategory": "dresses",
+    "sizes": ["S", "M", "L"],
+    "condition": "Excellent",
+    "brand": "Forever 21",
+    "description": "Flowing maxi dress with beautiful patterns. Perfect for summer events and casual outings.",
+    "inStock": true,
+    "featured": false,
+    "tags": ["maxi", "dress", "summer", "flowy"]
+  },
+  {
+    "id": "9",
+    "name": "Cashmere Scarf",
+    "price": 35.99,
+    "originalPrice": 89.99,
+    "image": "https://images.pexels.com/photos/1152077/pexels-photo-1152077.jpeg",
+    "images": [
+      "https://images.pexels.com/photos/1152077/pexels-photo-1152077.jpeg"
+    ],
+    "category": "accessories",
+    "subcategory": "scarves",
+    "sizes": ["One Size"],
+    "condition": "Excellent",
+    "brand": "Burberry",
+    "description": "Luxurious cashmere scarf in classic plaid pattern. Soft and warm.",
+    "inStock": true,
+    "featured": true,
+    "tags": ["cashmere", "scarf", "luxury", "plaid"]
+  },
+  {
+    "id": "10",
+    "name": "Formal Blazer",
+    "price": 65.99,
+    "originalPrice": 189.99,
+    "image": "https://images.pexels.com/photos/1183266/pexels-photo-1183266.jpeg",
+    "images": [
+      "https://images.pexels.com/photos/1183266/pexels-photo-1183266.jpeg"
+    ],
+    "category": "men",
+    "subcategory": "blazers",
+    "sizes": ["M", "L"],
+    "condition": "Very Good",
+    "brand": "Hugo Boss",
+    "description": "Professional blazer perfect for business meetings and formal events.",
+    "inStock": true,
+    "featured": false,
+    "tags": ["blazer", "formal", "business", "professional"]
+  }
+]
