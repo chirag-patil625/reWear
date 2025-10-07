@@ -40,6 +40,9 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
     dispatch({ type: 'TOGGLE_LIKE', payload: product }); // Dispatch the product to toggle like
   };
 
+  // Add a utility function to convert prices to INR
+  const convertToINR = (priceInUSD: number) => Math.round(priceInUSD * 83); // Example conversion rate
+
   return (
     <Link to={`/product/${product.id}`} className="group block">
       <div className="bg-white rounded-lg sm:rounded-xl shadow-sm hover:shadow-lg transition-all duration-300 overflow-hidden border border-gray-100 hover:border-gray-200">
@@ -101,10 +104,10 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
           
           <div className="flex items-center justify-between mb-2 sm:mb-3">
             <div className="flex items-center space-x-1 sm:space-x-2">
-              <span className="text-base sm:text-lg font-bold text-gray-900">€{product.price}</span>
+              <span className="text-base sm:text-lg font-bold text-gray-900">₹{convertToINR(product.price)}</span>
               {product.originalPrice && (
                 <span className="text-xs sm:text-sm text-gray-500 line-through">
-                  €{product.originalPrice}
+                  ₹{convertToINR(product.originalPrice)}
                 </span>
               )}
             </div>

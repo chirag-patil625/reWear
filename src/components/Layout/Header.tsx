@@ -19,7 +19,8 @@ export const Header: React.FC<HeaderProps> = ({ onCartClick }) => {
     { name: 'Men', path: '/men' },
     { name: 'Accessories', path: '/accessories' },
     { name: 'About', path: '/about' },
-    { name: 'Contact', path: '/contact' }
+    { name: 'Contact', path: '/contact' },
+    { name: 'Add Product', path: '/add-product' } // Added "Add Product" link
   ];
 
   const cartItemsCount = state.cart.reduce((total, item) => total + item.quantity, 0);

@@ -1,13 +1,22 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Recycle, Heart, Shield } from 'lucide-react';
+import productsData from '../data/products.json';
 import { ProductGrid } from '../components/Product/ProductGrid';
+import { ProductCard } from '../components/Product/ProductCard';
 import { useData } from '../hooks/useData';
 import { useAppContext } from '../context/AppContext';
 
 export const Home: React.FC = () => {
-  const { products, categories, loading } = useData();
+  const { categories, loading } = useData();
   const { state } = useAppContext();
+  const [products, setProducts] = useState([]);
+
+  // Load products from localStorage or fallback to products.json
+  useEffect(() => {
+    const savedProducts = localStorage.getItem('products');
+    setProducts(savedProducts ? JSON.parse(savedProducts) : productsData.products);
+  }, []);
 
   // Get featured products or first 8 products as fallback
   const featuredProducts = products.filter(p => p.featured).length > 0 
@@ -156,10 +165,10 @@ export const Home: React.FC = () => {
                     
                     <div className="flex items-center justify-between">
                       <div className="flex items-center space-x-2">
-                        <span className="text-lg font-bold text-gray-900">${product.price}</span>
+                        <span className="text-lg font-bold text-gray-900">₹{product.price}</span>
                         {product.originalPrice && (
                           <span className="text-sm text-gray-500 line-through">
-                            ${product.originalPrice}
+                            ₹{product.originalPrice}
                           </span>
                         )}
                       </div>

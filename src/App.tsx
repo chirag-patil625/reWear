@@ -1,6 +1,7 @@
+import React from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import { AppProvider } from './context/AppContext';
-import { Layout } from './components/Layout/Layout';
+import { Header } from './components/Layout/Header'; // Use the existing Header component
 import { Home } from './pages/Home';
 import { CategoryPage } from './pages/CategoryPage';
 import { ProductDetail } from './pages/ProductDetail';
@@ -10,12 +11,15 @@ import { Cart } from './pages/Cart';
 import { LikedProductsPage } from './pages/LikedProductsPage'; // Import the LikedProductsPage
 import { Checkout } from './pages/Checkout'; // Import the Checkout page
 import { OrderSuccess } from './pages/OrderSuccess'; // Import the OrderSuccess page
+import { AddProduct } from './pages/AddProduct'; // Import the AddProduct page
+import AddProducts from './pages/AddProducts';
 
 function App() {
   return (
     <AppProvider>
       <Router>
-        <Layout>
+        <Header onCartClick={() => {}} /> {/* Use the existing Header */}
+        <main className="py-8">
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/women" element={<CategoryPage category="women" />} />
@@ -28,8 +32,10 @@ function App() {
             <Route path="/liked" element={<LikedProductsPage />} /> {/* Add route for Liked Products Page */}
             <Route path="/checkout" element={<Checkout />} /> {/* Add route for Checkout */}
             <Route path="/order-success" element={<OrderSuccess />} /> {/* Add route for Order Success */}
+            <Route path="/add-product" element={<AddProduct />} /> {/* Add route for Add Product page */}
+            <Route path="/add-products" element={<AddProducts />} /> {/* Add route for Add Products page */}
           </Routes>
-        </Layout>
+        </main>
       </Router>
     </AppProvider>
   );

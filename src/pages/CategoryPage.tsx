@@ -281,10 +281,10 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ category: propCatego
                         
                         <div className="flex items-center justify-between">
                           <div className="flex items-center space-x-1 sm:space-x-2">
-                            <span className="text-base sm:text-lg lg:text-xl font-bold text-gray-900">€{product.price}</span>
+                            <span className="text-base sm:text-lg lg:text-xl font-bold text-gray-900">₹{product.price}</span>
                             {product.originalPrice && (
                               <span className="text-xs sm:text-sm text-gray-500 line-through">
-                                €{product.originalPrice}
+                                ₹{product.originalPrice}
                               </span>
                             )}
                           </div>

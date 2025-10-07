@@ -128,11 +128,11 @@ export const ProductDetail: React.FC = () => {
           </div>
 
           <div className="flex items-center space-x-4 mb-6">
-            <span className="text-3xl font-bold text-gray-900">${product.price}</span>
+            <span className="text-3xl font-bold text-gray-900">₹{product.price}</span>
             {product.originalPrice && (
               <>
                 <span className="text-xl text-gray-500 line-through">
-                  ${product.originalPrice}
+                  ₹{product.originalPrice}
                 </span>
                 <span className="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-medium">
                   {Math.round(((product.originalPrice - product.price) / product.originalPrice) * 100)}% OFF

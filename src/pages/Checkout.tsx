@@ -41,7 +41,7 @@ export const Checkout: React.FC = () => {
             <div className="flex-1">
               <h3 className="font-semibold text-gray-900">{item.product.name}</h3>
               <p className="text-sm text-gray-600">Size: {item.size}</p>
-              <p className="text-lg font-bold text-gray-900">${item.product.price}</p>
+              <p className="text-lg font-bold text-gray-900">₹{item.product.price}</p>
             </div>
             <span className="text-sm font-medium px-2">Qty: {item.quantity}</span>
           </div>
@@ -52,7 +52,7 @@ export const Checkout: React.FC = () => {
         <div className="space-y-2 mb-4">
           <div className="flex justify-between">
             <span>Subtotal</span>
-            <span>${subtotal.toFixed(2)}</span>
+            <span>₹{subtotal.toFixed(2)}</span>
           </div>
           <div className="flex justify-between">
             <span>Shipping</span>
@@ -60,7 +60,7 @@ export const Checkout: React.FC = () => {
           </div>
           <div className="border-t pt-2 flex justify-between font-semibold">
             <span>Total</span>
-            <span>${total.toFixed(2)}</span>
+            <span>₹{total.toFixed(2)}</span>
           </div>
         </div>
         <Link
